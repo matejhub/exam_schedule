@@ -7,7 +7,7 @@ import 'exam_detail_screen.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  // ЗАМЕНИ го со твојот број на индекс
+  
   static const String indexNumber = '232027';
 
   @override
