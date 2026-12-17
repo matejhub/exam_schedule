@@ -22,7 +22,7 @@ class Exam {
 
   String get roomsText => rooms.join(', ');
 
-  /// Формат: "X дена, Y часа"
+ 
   String get remainingTime {
     final diff = dateTime.difference(DateTime.now());
     final days = diff.inDays;
